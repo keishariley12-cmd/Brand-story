@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My Brand Story</title>
+<style>
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color:#f4f4f4;
+    margin:40px;
+}
+h1{
+    text-align:center;
+}
+.container{
+    max-width:800px;
+    margin:auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+}
+.story{
+    margin-top:20px;
+    line-height:1.6;
+}
+footer{
+    margin-top:30px;
+    text-align:center;
+    color:gray;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<h1>Brand Story</h1>
+<h2>Brand Name: CodeEase Solutions</h2>
+
+<div class="story">
+<p>
+In a world where businesses move faster than ever, managing billing and coding efficiently has become a growing challenge. CodeEase Solutions was created to bring clarity to complexity, offering a smarter way for businesses to handle their financial and administrative processes.
+
+The idea for CodeEase Solutions began when a group of entrepreneurs noticed how small business owners were spending countless hours dealing with billing errors, confusing codes, and outdated systems. These challenges didn’t just slow businesses down—they held them back from reaching their full potential. Determined to create a better solution, the founders set out to design a service that was both powerful and easy to use.
+
+CodeEase Solutions stands for precision, efficiency, and trust. The brand is built on the belief that every business, no matter its size, deserves access to tools that simplify operations and reduce stress. With a focus on accuracy and innovation, CodeEase provides reliable coding and billing solutions that eliminate errors and save valuable time.
+
+Designed for small businesses, startups, and growing organizations, CodeEase Solutions acts as a trusted partner. Its technology-driven approach ensures that users can streamline their workflow, improve financial tracking, and maintain compliance with industry standards. More importantly, it allows business owners to focus on what truly matters—serving their customers and expanding their vision.
+
+What makes CodeEase Solutions unique is its commitment to simplicity without sacrificing performance. The brand combines advanced technology with a user-friendly experience, making even the most complex processes feel manageable.
+
+At its core, CodeEase Solutions is more than just a service—it is a support system for modern businesses. Its mission is to empower organizations by removing the burden of complicated billing and coding tasks, giving them the freedom to grow with confidence.
+
+As businesses continue to evolve, CodeEase Solutions remains dedicated to innovation, reliability, and helping its clients succeed in an increasingly digital world.
+</p>
+</div>
+
+<footer>
+Created for Web Design Assignment
+</footer>
+
+</div>
+
+</body>
+</html>
